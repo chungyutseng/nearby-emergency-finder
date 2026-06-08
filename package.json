@@ -1,0 +1,11 @@
+{
+  "name": "nearby-emergency-finder",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "build:data": "node tools/build-stations.mjs",
+    "build:icons": "node tools/make-icons.mjs"
+  }
+}
